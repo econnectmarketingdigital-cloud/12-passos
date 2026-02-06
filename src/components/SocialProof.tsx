@@ -3,11 +3,7 @@ import { Star } from 'lucide-react';
 
 const SocialProof = () => {
     const testimonials = [
-        {
-            name: "Marcos Sheets Park S A",
-            role: "Aluno do Método",
-            content: "Quando me falaram do método, eu não acreditei que fosse possível. Porém, quando comecei a participar dos treinamentos, percebi que aqui tudo era diferente e que, realmente, para quem segue o método, o resultado vem. Antes do método, eu era CLT e ganhava um salário mínimo. Seguindo o método, no meu primeiro mês ganhei 2 mil reais, no segundo 5 mil, no terceiro 10 mil e no meu melhor mês 45 mil reais!"
-        },
+
         {
             name: "João Silva",
             role: "Corretor Iniciante",
