@@ -13,7 +13,9 @@ const Footer = () => {
                     <div className="flex flex-wrap justify-center gap-6 text-sm">
                         <Link to="/politica-de-privacidade" className="hover:text-brand-green transition-colors">Política de Privacidade</Link>
                         <Link to="/termos-de-uso" className="hover:text-brand-green transition-colors">Termos de Uso</Link>
-                        <a href="https://wa.me/5511912170007" target="_blank" rel="noopener noreferrer" className="hover:text-brand-green transition-colors">Contato</a>
+                        <a href="https://wa.me/556196707337" target="_blank" rel="noopener noreferrer" className="hover:text-brand-green transition-colors">WhatsApp</a>
+                        <a href="https://www.instagram.com/rafaeltarginooficial?igsh=MW5pNTd4bHBxNTFsMg==" target="_blank" rel="noopener noreferrer" className="hover:text-brand-green transition-colors">Instagram</a>
+                        <a href="mailto:rafaeltarginooficial@gmail.com" className="hover:text-brand-green transition-colors">Suporte</a>
                     </div>
 
                     <div className="text-center md:text-right text-sm">
